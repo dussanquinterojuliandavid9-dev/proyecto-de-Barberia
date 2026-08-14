@@ -7,7 +7,7 @@
 }
 
 body {
-    background-color: #333847;
+    background: #333847;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -30,6 +30,7 @@ body {
     height: auto;
 }
 
+
 /*  BOTONES PRINCIPALES  */
 .buttons-container {
     display: flex;
@@ -38,13 +39,21 @@ body {
     width: 100%;
     max-width: 320px;
     margin-bottom: 30px;
+     width: 100%;
+    max-width: 360px;
+    background-color: #333847;
+    padding: 39px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(196, 199, 10, 0.075);
+     transition: background-color 0.3s ease, transform 0.2s ease;
+   
 }
 
 .btn {
     padding: 14px 20px;
     border: none;
     border-radius: 8px;
-    background-color: #2b3b70;
+    background-color: #e9cb21ec;
     color: #ffffff;
     font-size: 17px;
     font-weight: 500;
@@ -55,7 +64,7 @@ body {
 }
 
 .btn:hover {
-    background-color: #384b94;
+    background-color: #ffcb3bec;
     transform: translateY(-2px);
 }
 
